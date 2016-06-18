@@ -7,6 +7,6 @@
 
 # Software:
 
-https://git-lfs.github.com./   -> Git for Large Data Files
+https://git-lfs.github.com./   -> Git for Large Data Files. I think it's best if your install this immediately, before the first pull
 
 https://filezilla-project.org/  -> Popular FTP protocall
